@@ -45,8 +45,8 @@ I'm **Nawal William**, a Shopify Developer from **Pakistan 🇵🇰** specialisi
 **Shopify & Templating**
 
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/shopify/shopify-original.svg" title="Shopify" width="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/liquid/liquid-plain.svg" title="Liquid" width="40" />
+  <img src="https://cdn.simpleicons.org/shopify/95BF47" title="Shopify" width="40" />
+  <img src="https://img.shields.io/badge/Liquid-95BF47?style=flat-square&logoColor=white" title="Liquid" height="40" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" title="JavaScript" width="40" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" title="Node.js" width="40" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/graphql/graphql-plain.svg" title="GraphQL" width="40" />
