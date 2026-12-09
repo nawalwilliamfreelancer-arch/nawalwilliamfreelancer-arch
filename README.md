@@ -1,3 +1,5 @@
+<img src="./wallpaper.png" alt="Nawal William banner" width="100%" />
+
 <div align="center">
 
 <a href="https://github.com/nawalwilliamfreelancer-arch">
